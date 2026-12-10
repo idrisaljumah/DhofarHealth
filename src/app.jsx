@@ -7,7 +7,7 @@ const DARK = '#1D3045';
 
 const NAV_LINKS = [
   { labelEn: 'Dhofar Health Services Innovation Platform', labelAr: 'منصة الابتكار للخدمات الصحية ظفار', url: 'https://ibtikar.dhofarhealth.om', active: true },
-  { labelEn: 'Nursing Pulse Platform', labelAr: 'منصة نبض التمريض', url: 'https://nabd-al-tamreed-311087688215.us-east1.run.app' },
+  { labelEn: 'Nursing Pulse Platform', labelAr: 'منصة نبض التمريض', url: 'https://nabd-al-tamreed.dhofarhealth.om' },
   { labelEn: 'Family Health Platform (coming soon)', labelAr: 'منصة صحة الاسرة (قريبا)', url: 'https://bushrawch.studio' },
   { labelEn: 'Salalah Healthy City Platform', labelAr: 'منصة مدينة صلالة الصحية', url: 'https://salalah-health-city.dhofarhealth.om' },
   { labelEn: 'Mental Health Platform', labelAr: 'منصة الصحة النفسية', url: 'https://idrisaljumah.github.io/mentaloman/' },
