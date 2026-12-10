@@ -1,0 +1,15 @@
+{
+  "name": "dhofarhealth",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/app.jsx --bundle --minify --target=es2020 --define:process.env.NODE_ENV='\"production\"' --legal-comments=eof --outfile=assets/app.js && tailwindcss -c src/tailwind.config.js -i src/styles.css -o assets/app.css --minify"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "tailwindcss": "3.4.17"
+  }
+}
