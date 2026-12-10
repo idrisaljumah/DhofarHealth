@@ -1,8 +1,8 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { createRoot } from 'react-dom/client';
 
-const VIDEO_URL = "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260821_114821_a8ca298f-be2c-4613-a4dd-51b69e16bbde.mp4";
-const LOGO_URL = "https://iili.io/n3hKUns.png";
+const VIDEO_URL = window.matchMedia('(max-width: 1023px)').matches ? 'assets/video-720.mp4' : 'assets/video-1080.mp4';
+const LOGO_URL = 'assets/logo.webp';
 const DARK = '#1D3045';
 
 const NAV_LINKS = [
@@ -165,6 +165,7 @@ function App() {
           muted
           playsInline
           preload="auto"
+            poster="assets/poster.jpg"
           className="absolute inset-0 w-full h-full object-cover"
         />
 
@@ -272,7 +273,7 @@ function App() {
                 <img
                   src={LOGO_URL}
                   alt="Directorate General Of Health Services - Dhofar Governorate"
-                  className="h-12 sm:h-14 md:h-16 lg:h-20 w-auto object-contain transition-transform duration-300 group-hover:scale-105 filter drop-shadow-[0_4px_14px_rgba(0,0,0,0.18)]"
+                  className={`h-12 sm:h-14 md:h-16 lg:h-[72px] w-auto object-contain transition duration-500 group-hover:scale-105 ${isLight ? 'brightness-0 invert' : ''}`}
                 />
               </a>
             </div>
@@ -511,7 +512,7 @@ function App() {
         style={{ transitionTimingFunction: 'cubic-bezier(0.4, 0, 0.2, 1)' }}
       >
         <div className="flex justify-between items-center px-6 sm:px-8 pt-8 sm:pt-12">
-          <img src={LOGO_URL} alt="Logo" className="h-10 w-auto object-contain" />
+          <img src={LOGO_URL} alt="Directorate General of Health Services - Dhofar Governorate" className="h-12 w-auto object-contain brightness-0 invert" />
           <button
             onClick={() => setIsMobileMenuOpen(false)}
             className="w-10 h-10 rounded-full border border-white/30 flex items-center justify-center hover:border-white transition-colors"
