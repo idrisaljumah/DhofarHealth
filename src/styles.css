@@ -12,3 +12,7 @@ body {
   margin: 0;
   padding: 0;
 }
+
+/* Arabic: no letter spacing, and slightly larger menu text */
+html[lang="ar"] [class*="tracking-"] { letter-spacing: 0; }
+html[lang="ar"] nav .text-xs { font-size: 0.875rem; }

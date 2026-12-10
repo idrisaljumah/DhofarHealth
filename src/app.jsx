@@ -99,7 +99,7 @@ function useVideoScrub() {
 
 function App() {
   const { containerRef, videoRef, scrollProgress } = useVideoScrub();
-  const [lang, setLang] = useState('en');
+  const [lang, setLang] = useState('ar');
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isMissionModalOpen, setIsMissionModalOpen] = useState(false);
   const [navMounted, setNavMounted] = useState(false);
