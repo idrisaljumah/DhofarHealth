@@ -6,11 +6,12 @@ const LOGO_URL = 'assets/logo.webp';
 const DARK = '#1D3045';
 
 const NAV_LINKS = [
-  { labelEn: 'Unified Innovation Platform', labelAr: 'منصة الابتكار الموحدة', url: 'https://remix-trial-908572062977.us-west1.run.app', active: true },
+  { labelEn: 'Dhofar Health Services Innovation Platform', labelAr: 'منصة الابتكار للخدمات الصحية ظفار', url: 'https://ibtikar.dhofarhealth.om', active: true },
   { labelEn: 'Nursing Pulse Platform', labelAr: 'منصة نبض التمريض', url: 'https://nabd-al-tamreed-311087688215.us-east1.run.app' },
   { labelEn: 'Family Health Platform (coming soon)', labelAr: 'منصة صحة الاسرة (قريبا)', url: 'https://bushrawch.studio' },
   { labelEn: 'Salalah Healthy City Platform', labelAr: 'منصة مدينة صلالة الصحية', url: 'https://salalah-health-city.dhofarhealth.om' },
-  { labelEn: 'Mental Health Platform', labelAr: 'منصة الصحة النفسية', url: 'https://idrisaljumah.github.io/mentaloman/' }
+  { labelEn: 'Mental Health Platform', labelAr: 'منصة الصحة النفسية', url: 'https://idrisaljumah.github.io/mentaloman/' },
+  { labelEn: 'Mahfodhat Majan', labelAr: 'محفوظات مجان', url: 'https://mahfodhatmajan.om' }
 ];
 
 // Inline SVG Icons matching lucide-react
