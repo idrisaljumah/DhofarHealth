@@ -10,7 +10,7 @@ const NAV_LINKS = [
   { labelEn: 'Nursing Pulse Platform', labelAr: 'منصة نبض التمريض', url: 'https://nabd-al-tamreed.dhofarhealth.om' },
   { labelEn: 'Family Health Platform (coming soon)', labelAr: 'منصة صحة الاسرة (قريبا)', url: 'https://bushrawch.studio' },
   { labelEn: 'Salalah Healthy City Platform', labelAr: 'منصة مدينة صلالة الصحية', url: 'https://salalah-health-city.dhofarhealth.om' },
-  { labelEn: 'Mental Health Platform', labelAr: 'منصة الصحة النفسية', url: 'https://idrisaljumah.github.io/mentaloman/' },
+  { labelEn: 'Mental Health Platform', labelAr: 'منصة الصحة النفسية', url: 'https://mentaloman.dhofarhealth.om/' },
   { labelEn: 'Mahfodhat Majan', labelAr: 'محفوظات مجان', url: 'https://mahfodhatmajan.om' }
 ];
 
