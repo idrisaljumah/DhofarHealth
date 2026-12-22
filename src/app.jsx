@@ -11,6 +11,7 @@ const NAV_LINKS = [
   { labelEn: 'Family Health Platform (coming soon)', labelAr: 'منصة صحة الاسرة (قريبا)', url: 'https://bushrawch.studio' },
   { labelEn: 'Salalah Healthy City Platform', labelAr: 'منصة مدينة صلالة الصحية', url: 'https://salalah-health-city.dhofarhealth.om' },
   { labelEn: 'Mental Health Platform', labelAr: 'منصة الصحة النفسية', url: 'https://mentaloman.dhofarhealth.om/' },
+  { labelEn: 'Dhofar Health Research Platform', labelAr: 'منصة ظفار للأبحاث الصحية', url: 'https://research.dhofarhealth.om/' },
   { labelEn: 'Mahfodhat Majan', labelAr: 'محفوظات مجان', url: 'https://mahfodhatmajan.om' }
 ];
 
@@ -507,7 +508,7 @@ function App() {
 
       {/* MOBILE MENU OVERLAY */}
       <div
-        className={`fixed inset-0 z-[100] bg-[#1D3045] flex flex-col justify-between transition-all duration-500 ${
+        className={`fixed inset-0 z-[100] overflow-y-auto bg-[#1D3045] flex flex-col justify-between transition-all duration-500 ${
           isMobileMenuOpen ? 'opacity-100 visible' : 'opacity-0 invisible pointer-events-none'
         }`}
         style={{ transitionTimingFunction: 'cubic-bezier(0.4, 0, 0.2, 1)' }}
